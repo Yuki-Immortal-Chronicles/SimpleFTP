@@ -1,0 +1,6 @@
+{
+  "project": "SimpleFTP",
+  "type": "upload-test",
+  "enabled": true,
+  "items": [1, 2, 3]
+}

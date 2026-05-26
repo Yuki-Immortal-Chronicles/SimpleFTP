@@ -1,0 +1,2 @@
+Filename contains spaces.
+Use quotes with STOR when needed.

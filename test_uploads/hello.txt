@@ -1,0 +1,3 @@
+SimpleFTP upload test file.
+Line 2: ASCII text.
+Line 3: 1234567890.

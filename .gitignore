@@ -1,0 +1,29 @@
+# IDE
+.idea/
+
+# CMake / MinGW build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Binaries
+*.out
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+
+# Runtime data
+server_root/
+client_downloads/
+
+# Logs and temporary files
+*.log
+*.err
+*.tmp
+*.stackdump
